@@ -1,0 +1,115 @@
+/* =====================
+   GLOBAL
+===================== */
+body {
+    background-color: #F4F6F9;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #2E2E2E;
+    margin: 0;
+}
+
+.wrapper {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* =====================
+   SIDEBAR
+===================== */
+.sidebar {
+    width: 240px;
+    height: 100vh;
+    position: fixed;
+    background-color: #1F2A44;
+    color: #EAEAEA;
+}
+
+.sidebar h4 {
+    padding: 16px;
+    text-align: center;
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+    font-weight: 600;
+}
+
+.sidebar a {
+    color: #EAEAEA;
+    padding: 12px 20px;
+    display: block;
+    text-decoration: none;
+    transition: background 0.3s;
+}
+
+.sidebar a:hover,
+.sidebar a.bg-secondary,
+.sidebar a.active {
+    background-color: #4A7C7A;
+    color: #FFFFFF;
+}
+
+/* =====================
+   CONTENT
+===================== */
+.content {
+    margin-left: 240px;
+    padding: 24px;
+    width: calc(100% - 240px);
+}
+
+/* =====================
+   HEADING
+===================== */
+h3, h4, h5 {
+    color: #1F2A44;
+    font-weight: 600;
+}
+
+/* =====================
+   CARD
+===================== */
+.card {
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    border: none;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+}
+
+.card-kpi {
+    border-left: 5px solid #4A7C7A;
+}
+
+/* =====================
+   BUTTON
+===================== */
+.btn-primary {
+    background-color: #4A7C7A;
+    border: none;
+    border-radius: 20px;
+}
+
+.btn-primary:hover {
+    background-color: #3E6B69;
+}
+
+/* =====================
+   TABLE
+===================== */
+.table thead {
+    background-color: #1F2A44;
+    color: #FFFFFF;
+}
+
+.table tbody tr:hover {
+    background-color: #F1F4F6;
+}
+
+/* =====================
+   FOOTER
+===================== */
+.footer {
+    background-color: #1F2A44;
+    color: #ffffff;
+    text-align: center;
+    padding: 12px 0;
+    width: calc(100% - 240px);
+    margin-left: 240px;
+}
